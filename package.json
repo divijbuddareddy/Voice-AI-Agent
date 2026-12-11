@@ -1,0 +1,14 @@
+{
+  "name": "pixel-sreeni-voice-ai",
+  "version": "1.0.0",
+  "description": "Voice AI agent backend for Pixel Sreeni Photography Institute (inbound/outbound calls, CRM updates, WhatsApp registration links)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

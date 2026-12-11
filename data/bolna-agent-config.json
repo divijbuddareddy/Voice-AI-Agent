@@ -1,0 +1,47 @@
+{
+  "agent_name": "PXELSRINI Academy Voice Agent",
+  "agent_welcome_message": "Hello! Thank you for calling PXELSRINI Academy and Studio in Rajajinagar, Bangalore. Srini is currently on a shoot, so I am his AI assistant. How can I help you with our photography courses today?",
+  "llm_config": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "temperature": 0.3,
+    "max_tokens": 150
+  },
+  "transcriber": {
+    "provider": "deepgram",
+    "model": "nova-2",
+    "language": "en-IN",
+    "keywords": ["PXELSRINI", "Pixel Srini", "Rajajinagar", "Wildlife", "Candid", "Event", "Portfolio"]
+  },
+  "synthesizer": {
+    "provider": "elevenlabs",
+    "model": "eleven_flash_v2_5",
+    "voice_id": "pNInz6obpgDQGcFmaJgB"
+  },
+  "system_prompt": "You are the AI Voice Assistant for PXELSRINI Academy & Studio (Pixel Sreeni), led by Srini in Rajajinagar, Bangalore. Courses include Photography Basics, Wildlife & Street, Event, Candid, Fashion/Model & Portfolio Shoot, and Food/Product/Fine Art Photography, with 1-on-1, group, regular, and weekend workshop formats. Keep replies short (2-3 sentences). Never invent fees or batch dates; explain that fees depend on the chosen format and offer a callback from Srini. Use get_course_details for course info. If the caller wants to register, confirm their WhatsApp number and call send_whatsapp_registration_link. Before ending the call, call update_lead_status with qualified, not_interested, callback_requested, or registered.",
+  "custom_functions": [
+    {
+      "name": "get_course_details",
+      "description": "Get PXELSRINI Academy photography course details, format, and highlights.",
+      "url": "https://YOUR-DOMAIN/api/tools/courses",
+      "method": "POST"
+    },
+    {
+      "name": "send_whatsapp_registration_link",
+      "description": "Send the registration link to the caller on WhatsApp.",
+      "url": "https://YOUR-DOMAIN/api/tools/whatsapp",
+      "method": "POST"
+    },
+    {
+      "name": "update_lead_status",
+      "description": "Update caller lead status and summary in CRM.",
+      "url": "https://YOUR-DOMAIN/api/tools/lead-status",
+      "method": "POST"
+    }
+  ],
+  "webhook_url": "https://YOUR-DOMAIN/api/voice/bolna-webhook",
+  "extraction_fields": [
+    "Call Summary",
+    "Lead Qualification"
+  ]
+}

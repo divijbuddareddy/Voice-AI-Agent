@@ -1,0 +1,90 @@
+{
+  "institute": {
+    "name": "PXELSRINI Academy & Studio",
+    "founder": "Srini",
+    "tagline": "Hands-on Photography Training & Studio",
+    "location": "Dr. Rajkumar Road, 2nd Block, Rajajinagar, Bangalore, Karnataka",
+    "website": "https://pixelsrini.com",
+    "registrationUrl": "https://pixelsrini.com",
+    "trainingFormats": [
+      "One-on-one training",
+      "Group training",
+      "Regular classes",
+      "Weekend workshops"
+    ]
+  },
+  "courses": [
+    {
+      "id": "basics",
+      "name": "Photography Basics",
+      "duration": "Modular (Regular / Weekend / 1-on-1)",
+      "format": "Studio + Practical Sessions",
+      "feeINR": null,
+      "highlights": [
+        "Camera mechanics, sensors, and exposure triangle (shutter speed, aperture, ISO)",
+        "Depth of field, white balance, and composition",
+        "Hands-on foundation for hobbyists and aspiring professionals"
+      ]
+    },
+    {
+      "id": "wildlife",
+      "name": "Wildlife & Street Photography",
+      "duration": "Modular (Regular / Weekend / 1-on-1)",
+      "format": "Theory + Outdoor Practical",
+      "feeINR": null,
+      "highlights": [
+        "Tracking fast-moving subjects and natural light exposure",
+        "Fieldcraft, framing, and storytelling",
+        "Post-processing and retouching workflow"
+      ]
+    },
+    {
+      "id": "event",
+      "name": "Event Photography",
+      "duration": "Modular (Regular / Weekend / 1-on-1)",
+      "format": "Offline + Practical Coverage",
+      "feeINR": null,
+      "highlights": [
+        "Low-light flash & ambient balancing",
+        "Event and wedding coverage workflow",
+        "Image selection and fast-turnaround retouching"
+      ]
+    },
+    {
+      "id": "candid",
+      "name": "Candid Photography",
+      "duration": "Modular (Regular / Weekend / 1-on-1)",
+      "format": "Offline + Live Shoot Practice",
+      "feeINR": null,
+      "highlights": [
+        "Storytelling & anticipating unposed moments",
+        "Prime lens framing and natural expressions",
+        "Portfolio building & retouching"
+      ]
+    },
+    {
+      "id": "model-portfolio",
+      "name": "Fashion, Model & Portfolio Shoot",
+      "duration": "Modular (Regular / Weekend / 1-on-1)",
+      "format": "Studio + Portfolio Shoot",
+      "feeINR": null,
+      "highlights": [
+        "Special lighting techniques, light modifiers, and light ratios",
+        "High-key and low-key photography with portfolio-building model shoots",
+        "Posing direction & professional image retouching"
+      ]
+    },
+    {
+      "id": "commercial",
+      "name": "Food, Product & Fine Art Photography",
+      "duration": "Modular (Regular / Weekend / 1-on-1)",
+      "format": "Studio + Advanced Lighting",
+      "feeINR": null,
+      "highlights": [
+        "Food, product & e-commerce, and fine art photography",
+        "Advanced lighting: splash, levitation, and flat-lay photography",
+        "Commercial photo retouching"
+      ]
+    }
+  ]
+}
